@@ -6,7 +6,7 @@ I design and build fast Android mobile apps, full-stack web applications, and cl
 
 - 🏠 **Official Web Hub:** https://krishnagujar592-cell.github.io/
 - 🌐 **Portfolio Website:** https://krishnagujar592-cell.github.io/krushna-gujar-patil/
-- 📄 **DocuFlow AI (120+ PDF Tools):** https://krishnagujar592-cell.github.io/docuflow-ai/ · [Portfolio Mirror](https://krishnagujar592-cell.github.io/krushna-gujar-patil/docuflow-ai/) · [Download APK v1.1.0](https://github.com/krishnagujar592-cell/docuflow-ai/releases/download/v1.1.0/DocuFlow-AI-v1.1.0.apk)
+- 🧰 **Krushna Tools (17 Private PDF, Text, Audio, Image & Utility Tools):** https://krishnagujar592-cell.github.io/krushna-tools/ · [Source Code](https://github.com/krishnagujar592-cell/krushna-tools)
 - 📧 **Email:** krushnagujar55@gmail.com
 - 💬 **WhatsApp:** https://wa.me/919673911067
 - 📸 **Instagram:** https://www.instagram.com/krushnagujarpatil_o5
@@ -17,8 +17,8 @@ I design and build fast Android mobile apps, full-stack web applications, and cl
 
 | Project | Description | Link |
 | :--- | :--- | :--- |
-| **Krushna Gujar Patil Portfolio** | Official portfolio website with Firebase Auth, OTP verification & DocuFlow AI | [krushna-gujar-patil](https://github.com/krishnagujar592-cell/krushna-gujar-patil) |
-| **DocuFlow AI** | AI PDF Reader, Camera Scanner, Google Sync & 120 On-Device PDF/Image Tools | [docuflow-ai](https://github.com/krishnagujar592-cell/docuflow-ai) ([APK v1.1.0](https://github.com/krishnagujar592-cell/docuflow-ai/releases/download/v1.1.0/DocuFlow-AI-v1.1.0.apk)) |
+| **Krushna Gujar Patil Portfolio** | Official portfolio website with Firebase Auth, OTP verification & Krushna Tools | [krushna-gujar-patil](https://github.com/krishnagujar592-cell/krushna-gujar-patil) |
+| **Krushna Tools** | Private browser workspace with 17 PDF, Text, Audio, Image & Utility tools (installable PWA) | [krushna-tools](https://github.com/krishnagujar592-cell/krushna-tools) ([Live Web App](https://krishnagujar592-cell.github.io/krushna-tools/)) |
 | **Krushna Portfolio App** | Android mobile companion app | [krushna-portfolio-app](https://github.com/krishnagujar592-cell/krushna-portfolio-app) |
 | **Krushna Music App** | Offline music player with playlists, equalizer & sleep timer | [krushna-music-app](https://github.com/krishnagujar592-cell/krushna-music-app) |
 
